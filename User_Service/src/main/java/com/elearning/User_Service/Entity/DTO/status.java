@@ -1,0 +1,13 @@
+package com.elearning.User_Service.Entity.DTO;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class status {
+    private int nb_student;
+    private int nb_teacher;
+}
